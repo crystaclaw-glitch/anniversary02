@@ -67,3 +67,10 @@ button{font-family:inherit;cursor:pointer}
 @media(min-width:900px){.v1.fc{display:block}.v1 .vis img{width:min(60%,300px)}.v1 .vis{height:min(56dvh,480px)}}
 .pb{padding-top:100px}.pb>.kk{position:absolute;left:16px;top:26px}
 @media(min-width:900px){.v{align-content:center}}
+
+/* perbaikan flip kartu di Safari iPhone: sisi depan disembunyikan tepat di tengah putaran */
+.ff{transition:visibility 0s .45s}
+.fb{visibility:hidden;transition:visibility 0s .45s}
+.fi.f .ff{visibility:hidden}
+.fi.f .fb{visibility:visible}
+.ff *,.fb *{backface-visibility:hidden;-webkit-backface-visibility:hidden}
